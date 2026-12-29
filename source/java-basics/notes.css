@@ -1,0 +1,63 @@
+/* Only loaded on the Java index and chapter pages. */
+.article-entry { overflow-wrap: anywhere; }
+.article-entry h2 { line-height: 1.5; scroll-margin-top: 1rem; }
+.article-entry > table { display: block; overflow-x: auto; }
+.article-entry > table th, .article-entry > table td {
+  padding: .7em 1em .7em 0;
+  min-width: 4em;
+  text-align: left;
+}
+.article-entry > table code { white-space: nowrap; }
+#post-java-basics .article-entry > table { display: table; }
+#post-java-basics td:first-child { width: 40%; }
+#post-java-basics #more { display: block; scroll-margin-top: 1rem; }
+#java-search:has(input:disabled) { visibility: hidden; }
+#java-search label, #questions summary { font-weight: 600; font-size: 1.1em; }
+#java-query {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: .65em 0;
+  padding: .65em .8em;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 16px;
+  color: inherit;
+}
+#java-results { max-height: 42vh; overflow-y: auto; }
+#java-results li, #questions li { margin: .4em 0; }
+#questions { scroll-margin-top: 1rem; }
+#questions summary { cursor: pointer; }
+.article-entry .java-back {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 2;
+  padding: .55em .9em;
+  color: #146082;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 1.5em;
+  box-shadow: 0 2px 6px #0001;
+}
+@media (max-width: 600px) {
+  .article-entry h2 { font-size: 1.2em; }
+  .article-entry > table { overflow-wrap: normal; }
+  #post-java-basics .article-entry > table,
+  #post-java-basics tbody, #post-java-basics tr, #post-java-basics td {
+    display: block;
+    width: auto;
+  }
+  #post-java-basics thead { display: none; }
+  #post-java-basics td:first-child {
+    width: auto;
+    padding-bottom: 0;
+    border: 0;
+    font-size: 1.1em;
+  }
+  #post-java-basics td + td { padding-top: .2em; }
+  .article-entry .java-back { font-size: .85em; right: .5rem; bottom: .5rem; }
+}
+@media print {
+  .java-back, #java-search { display: none; }
+}
